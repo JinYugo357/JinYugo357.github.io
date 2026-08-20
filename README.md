@@ -1,5 +1,5 @@
 <head>
-    <title> Emana's Portfolio Sample </title>
+Emana's Portfolio Sample
 </head>
 <body style="background-color: lightslategray;">
     <img src="https://scontent.fmnl37-1.fna.fbcdn.net/v/t39.30808-6/277806665_1007101599906756_5618129126681176536_n.jpg?stp=dst-jpg_tt6&cstp=mx878x878&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFz1DRBeSSMXjAgSjbDsLtmgDyycH3MxUiAPLJwfczFSAN2gfk-hJbk4ikvN54Ses42vVRItCBRWk_mmVU2khTm&_nc_ohc=cuHkvS9CyIcQ7kNvwGM7QSS&_nc_oc=AdqzAlxhBStqbDAfsI-ixAfDrBZC_izIAUUETK8iDs9mET-RYleyYsxVskn1LZoUIqc&_nc_zt=23&_nc_ht=scontent.fmnl37-1.fna&_nc_gid=32LXyRB6Yd3lorzhRx783Q&_nc_ss=7b2a8&oh=00_AQEmHnlVaLSJ2OYKgoqiSoZKPF09xYl9tQIfIn--4FwDTQ&oe=6A8C5261"
